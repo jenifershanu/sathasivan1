@@ -1,0 +1,1 @@
+{"name":"sp-hrms","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"next":"^15","react":"^19","react-dom":"^19","bcryptjs":"^3"},"engines":{"node":">=22.13"}}
